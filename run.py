@@ -2,7 +2,6 @@ import os
 import pytest
 import sys
 import logging
-from utils.send_feishu_msg import send_feishu_message
 
 if __name__ == "__main__":
 
@@ -42,5 +41,6 @@ if __name__ == "__main__":
     pytest.main(["-vs", "./testcases/test_runner.py", "--alluredir", "./report/json_report", "--clean-alluredir"])
     os.system("allure generate ./report/json_report -o ./report/html_report --clean")
 
+    from utils.send_feishu_msg import send_feishu_message
     # 发送测试报告消息
     send_feishu_message()
