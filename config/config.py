@@ -28,4 +28,9 @@ PROJECT = "星云ERP"
 FEISHU_IS_SEND = True
 
 # 测试报告的地址
-REPORT_PATH = "http://192.168.10.171:8080/view/all/job/jkzdh_git_erp/allure/"
+import os
+if os.environ["ENV"] == "test":
+    REPORT_PATH = "http://192.168.10.171:8080/view/all/job/jkzdh_git_erp/allure/"
+elif os.environ["ENV"] == "prod":
+    REPORT_PATH = "http://192.168.10.171:8080/job/jkzdh_git_erp_pord/allure/"
+    
