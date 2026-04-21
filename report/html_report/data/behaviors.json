@@ -7,13 +7,13 @@
       "name" : "获取验证码",
       "children" : [ {
         "name" : "ID:1 -- 成功获取验证码",
-        "uid" : "93f518900c27a68b",
+        "uid" : "94e4f6770ea23d30",
         "parentUid" : "413d91bd8f850955144d101e827ae6e4",
         "status" : "passed",
         "time" : {
-          "start" : 1749552494169,
-          "stop" : 1749552494235,
-          "duration" : 66
+          "start" : 1749610690672,
+          "stop" : 1749610690717,
+          "duration" : 45
         },
         "flaky" : false,
         "newFailed" : false,
@@ -24,13 +24,13 @@
       "name" : "登录成功",
       "children" : [ {
         "name" : "ID:2 -- 用户登录成功",
-        "uid" : "f198af22860e667e",
+        "uid" : "5a31798c0a802f42",
         "parentUid" : "042b9092e0c4b54d519e1454a1382269",
         "status" : "passed",
         "time" : {
-          "start" : 1749552494243,
-          "stop" : 1749552494517,
-          "duration" : 274
+          "start" : 1749610690723,
+          "stop" : 1749610690967,
+          "duration" : 244
         },
         "flaky" : false,
         "newFailed" : false,
@@ -45,13 +45,13 @@
       "name" : "查询采购订单",
       "children" : [ {
         "name" : "ID:3 -- 成功查询采购订单",
-        "uid" : "2bf8b439fd4b55d7",
+        "uid" : "5608db2679511ea",
         "parentUid" : "ae2a1c7f5e0164d72221ae04857d222c",
         "status" : "passed",
         "time" : {
-          "start" : 1749552494540,
-          "stop" : 1749552494637,
-          "duration" : 97
+          "start" : 1749610690972,
+          "stop" : 1749610691038,
+          "duration" : 66
         },
         "flaky" : false,
         "newFailed" : false,
@@ -60,5 +60,133 @@
       "uid" : "ae2a1c7f5e0164d72221ae04857d222c"
     } ],
     "uid" : "4951690193ced71d79428aec52b2fb39"
+  }, {
+    "name" : "销售",
+    "children" : [ {
+      "name" : "新增销售订单",
+      "children" : [ {
+        "name" : "ID:4 -- 成功新增销售订单",
+        "uid" : "3ab542d4fb89b2a1",
+        "parentUid" : "1fbded36a7a9feb0174f8881ef2debd1",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691047,
+          "stop" : 1749610691119,
+          "duration" : 72
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 4, 'feature': '销售', 'story': '新增销售订单', 'title': '成功新增销售订单', 'method': 'post', 'path': '/sale/order', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': None, 'data': None, 'json': '{\"scId\":\"1900213502824550400\",\"customerId\":\"1914290764762976256\",\"salerId\":\"1902189076078006272\",\"description\":\"\",\"payTypes\":[{\"id\":\"2\",\"payAmount\":\"30000\",\"text\":\"\"}],\"products\":[{\"productId\":\"1902890615214051328\",\"oriPrice\":3000,\"taxPrice\":3000,\"discountRate\":\"100.00\",\"orderNum\":\"10\",\"description\":\"\"}]}', 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "1fbded36a7a9feb0174f8881ef2debd1"
+    }, {
+      "name" : "查询销售订单列表",
+      "children" : [ {
+        "name" : "ID:5 -- 成功查询销售订单列表",
+        "uid" : "a2986084c1c79a8",
+        "parentUid" : "63e7db7cfb5d9eedeb2aa3d1974b99fc",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691130,
+          "stop" : 1749610691214,
+          "duration" : 84
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 5, 'feature': '销售', 'story': '查询销售订单列表', 'title': '成功查询销售订单列表', 'method': 'get', 'path': '/sale/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-11 00:00:00\",\"createEndTime\":\"2025-06-11 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"createBy\",\"scName\"]', 'expected': '[200,\"系统管理员\",\"北梦仓库1\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"order_id\": \"$..id\"}', 'sqlExData': None, 'is_true': True}" ]
+      }, {
+        "name" : "ID:9 -- 成功查询销售订单列表未审核的数据",
+        "uid" : "2a918dcd2a2b54b8",
+        "parentUid" : "63e7db7cfb5d9eedeb2aa3d1974b99fc",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691401,
+          "stop" : 1749610691467,
+          "duration" : 66
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 9, 'feature': '销售', 'story': '查询销售订单列表', 'title': '成功查询销售订单列表未审核的数据', 'method': 'get', 'path': '/sale/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-11 00:00:00\",\"createEndTime\":\"2025-06-11 23:59:59\",\"status\":0}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"order_id2\": \"$..id\"}', 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "63e7db7cfb5d9eedeb2aa3d1974b99fc"
+    }, {
+      "name" : "查看销售订单",
+      "children" : [ {
+        "name" : "ID:6 -- 成功查看销售订单的基础数据",
+        "uid" : "e90c5ce484857ec9",
+        "parentUid" : "70035c56e38d1863e8d3bc15dcb0497d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691221,
+          "stop" : 1749610691271,
+          "duration" : 50
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 6, 'feature': '销售', 'story': '查看销售订单', 'title': '成功查看销售订单的基础数据', 'method': 'get', 'path': '/component/timeline/order', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"orderId\":\"{{order_id}}\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"createBy\"]', 'expected': '[200,\"系统管理员\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      }, {
+        "name" : "ID:7 -- 成功查看销售订单的商品数据",
+        "uid" : "768a173182333904",
+        "parentUid" : "70035c56e38d1863e8d3bc15dcb0497d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691278,
+          "stop" : 1749610691340,
+          "duration" : 62
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 7, 'feature': '销售', 'story': '查看销售订单', 'title': '成功查看销售订单的商品数据', 'method': 'get', 'path': '/sale/order', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"id\":\"{{order_id}}\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"createBy\",\"brandName\"]', 'expected': '[200,\"系统管理员\",\"盯是若想\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"payTypeId\": \"$..payTypeId\"}', 'sqlExData': None, 'is_true': True}" ]
+      }, {
+        "name" : "ID:8 -- 成功查看销售订单的支付方式",
+        "uid" : "af3ce200db036a01",
+        "parentUid" : "70035c56e38d1863e8d3bc15dcb0497d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691347,
+          "stop" : 1749610691393,
+          "duration" : 46
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 8, 'feature': '销售', 'story': '查看销售订单', 'title': '成功查看销售订单的支付方式', 'method': 'post', 'path': '/selector/paytype/load', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': None, 'data': None, 'json': '[\"{{payTypeId}}\"]', 'files': None, 'check': '[\"code\",\"name\"]', 'expected': '[200,\"微信支付\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "70035c56e38d1863e8d3bc15dcb0497d"
+    }, {
+      "name" : "审核销售订单",
+      "children" : [ {
+        "name" : "ID:10 -- 审核拒绝销售订单",
+        "uid" : "ce06e493f9e3d32d",
+        "parentUid" : "8100ee5e9c07fb64e1ebf96dd811a688",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691474,
+          "stop" : 1749610691557,
+          "duration" : 83
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 10, 'feature': '销售', 'story': '审核销售订单', 'title': '审核拒绝销售订单', 'method': 'patch', 'path': '/sale/order/approve/refuse', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': None, 'data': None, 'json': '{\"id\":\"{{order_id2}}\",\"refuseReason\":\"222\"}', 'files': None, 'check': '[\"code\",\"msg\"]', 'expected': '[200,\"success\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "8100ee5e9c07fb64e1ebf96dd811a688"
+    }, {
+      "name" : "删除销售订单",
+      "children" : [ {
+        "name" : "ID:11 -- 成功删除销售订单",
+        "uid" : "292ca95317a5de8f",
+        "parentUid" : "696824565eeade92e7c082758547e075",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749610691564,
+          "stop" : 1749610691629,
+          "duration" : 65
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 11, 'feature': '销售', 'story': '删除销售订单', 'title': '成功删除销售订单', 'method': 'delete', 'path': '/sale/order', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': None, 'data': '{\"id\":\"{{order_id2}}\"}', 'json': None, 'files': None, 'check': '[\"code\",\"msg\"]', 'expected': '[200,\"success\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "696824565eeade92e7c082758547e075"
+    } ],
+    "uid" : "a6ed61e7a960be2a12e8c1ed5436433a"
   } ]
 }

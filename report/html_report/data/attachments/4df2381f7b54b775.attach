@@ -1,0 +1,1 @@
+{'method': 'get', 'url': 'http://1.95.210.32:9005/purchase/order/query', 'headers': {'accept': 'application/json, text/plain, */*', 'x-auth-token': '3110e4f3-360e-4610-b721-857c71cb71ae'}, 'params': {'pageIndex': 1, 'pageSize': 20, 'createStartTime': '2025-05-08 00:00:00', 'createEndTime': '2025-06-08 23:59:59'}, 'data': None, 'json': None, 'files': None}

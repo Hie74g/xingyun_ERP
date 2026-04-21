@@ -1,30 +1,110 @@
 [ {
-  "uid" : "93f518900c27a68b",
+  "uid" : "94e4f6770ea23d30",
   "name" : "ID:1 -- 成功获取验证码",
   "time" : {
-    "start" : 1749552494169,
-    "stop" : 1749552494235,
+    "start" : 1749610690672,
+    "stop" : 1749610690717,
+    "duration" : 45
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5608db2679511ea",
+  "name" : "ID:3 -- 成功查询采购订单",
+  "time" : {
+    "start" : 1749610690972,
+    "stop" : 1749610691038,
     "duration" : 66
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "f198af22860e667e",
-  "name" : "ID:2 -- 用户登录成功",
+  "uid" : "e90c5ce484857ec9",
+  "name" : "ID:6 -- 成功查看销售订单的基础数据",
   "time" : {
-    "start" : 1749552494243,
-    "stop" : 1749552494517,
-    "duration" : 274
+    "start" : 1749610691221,
+    "stop" : 1749610691271,
+    "duration" : 50
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "2bf8b439fd4b55d7",
-  "name" : "ID:3 -- 成功查询采购订单",
+  "uid" : "a2986084c1c79a8",
+  "name" : "ID:5 -- 成功查询销售订单列表",
   "time" : {
-    "start" : 1749552494540,
-    "stop" : 1749552494637,
-    "duration" : 97
+    "start" : 1749610691130,
+    "stop" : 1749610691214,
+    "duration" : 84
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5a31798c0a802f42",
+  "name" : "ID:2 -- 用户登录成功",
+  "time" : {
+    "start" : 1749610690723,
+    "stop" : 1749610690967,
+    "duration" : 244
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ce06e493f9e3d32d",
+  "name" : "ID:10 -- 审核拒绝销售订单",
+  "time" : {
+    "start" : 1749610691474,
+    "stop" : 1749610691557,
+    "duration" : 83
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "768a173182333904",
+  "name" : "ID:7 -- 成功查看销售订单的商品数据",
+  "time" : {
+    "start" : 1749610691278,
+    "stop" : 1749610691340,
+    "duration" : 62
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "292ca95317a5de8f",
+  "name" : "ID:11 -- 成功删除销售订单",
+  "time" : {
+    "start" : 1749610691564,
+    "stop" : 1749610691629,
+    "duration" : 65
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "af3ce200db036a01",
+  "name" : "ID:8 -- 成功查看销售订单的支付方式",
+  "time" : {
+    "start" : 1749610691347,
+    "stop" : 1749610691393,
+    "duration" : 46
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2a918dcd2a2b54b8",
+  "name" : "ID:9 -- 成功查询销售订单列表未审核的数据",
+  "time" : {
+    "start" : 1749610691401,
+    "stop" : 1749610691467,
+    "duration" : 66
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3ab542d4fb89b2a1",
+  "name" : "ID:4 -- 成功新增销售订单",
+  "time" : {
+    "start" : 1749610691047,
+    "stop" : 1749610691119,
+    "duration" : 72
   },
   "status" : "passed",
   "severity" : "normal"

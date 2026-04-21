@@ -1,6 +1,17 @@
 {
-  "total" : 2,
+  "total" : 3,
   "items" : [ {
+    "uid" : "a6ed61e7a960be2a12e8c1ed5436433a",
+    "name" : "销售",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 5,
+      "unknown" : 0,
+      "total" : 5
+    }
+  }, {
     "uid" : "6e12e06fb17fec92464fd1fd24bca881",
     "name" : "登录",
     "statistic" : {

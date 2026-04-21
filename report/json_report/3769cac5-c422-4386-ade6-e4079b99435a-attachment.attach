@@ -1,0 +1,1 @@
+{'method': 'post', 'url': 'http://1.95.210.32:9005/selector/paytype/load', 'headers': {'accept': 'application/json, text/plain, */*', 'x-auth-token': '3110e4f3-360e-4610-b721-857c71cb71ae'}, 'params': None, 'data': None, 'json': ['2'], 'files': None}

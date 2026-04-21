@@ -1,1 +1,0 @@
-{'method': 'post', 'url': 'http://1.95.210.32:9005/auth/login', 'headers': {'accept': 'application/json, text/plain, */*'}, 'params': None, 'data': {'username': '1000@admin', 'password': 'admin', 'sn': 'a63facf8ba824f77bc773619eb00e41f', 'captcha': 'aaaa'}, 'json': None, 'files': None}

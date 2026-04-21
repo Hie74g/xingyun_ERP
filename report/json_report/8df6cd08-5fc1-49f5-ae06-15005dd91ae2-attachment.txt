@@ -1,0 +1,5 @@
+[32mINFO    [0m root:test_runner.py:35 0.用例ID:10 模块:销售 场景:审核销售订单 标题:审核拒绝销售订单
+[32mINFO    [0m root:analyse_case.py:26 1.解析请求数据, 请求数据为: {'method': 'patch', 'url': 'http://1.95.210.32:9005/sale/order/approve/refuse', 'headers': {'accept': 'application/json, text/plain, */*', 'x-auth-token': '3110e4f3-360e-4610-b721-857c71cb71ae'}, 'params': None, 'data': None, 'json': {'id': '1932633426947608576', 'refuseReason': '222'}, 'files': None}
+[32mINFO    [0m root:send_request.py:13 2.发送HTTP请求, 响应文本为: {"code":200,"msg":"success","traceId":"d11e29d87a133084"}
+[32mINFO    [0m root:asserts.py:19 3.HTTP响应断言内容: 实际结果(200) == 预期结果(200)
+[32mINFO    [0m root:asserts.py:19 3.HTTP响应断言内容: 实际结果(success) == 预期结果(success)

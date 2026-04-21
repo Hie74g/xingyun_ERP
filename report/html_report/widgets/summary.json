@@ -5,16 +5,16 @@
     "failed" : 0,
     "broken" : 0,
     "skipped" : 0,
-    "passed" : 3,
+    "passed" : 11,
     "unknown" : 0,
-    "total" : 3
+    "total" : 11
   },
   "time" : {
-    "start" : 1749552494169,
-    "stop" : 1749552494637,
-    "duration" : 468,
-    "minDuration" : 66,
-    "maxDuration" : 274,
-    "sumDuration" : 437
+    "start" : 1749610690672,
+    "stop" : 1749610691629,
+    "duration" : 957,
+    "minDuration" : 45,
+    "maxDuration" : 244,
+    "sumDuration" : 883
   }
 }

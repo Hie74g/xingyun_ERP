@@ -1,0 +1,1 @@
+{'method': 'patch', 'url': 'http://1.95.210.32:9005/sale/order/approve/refuse', 'headers': {'accept': 'application/json, text/plain, */*', 'x-auth-token': '3110e4f3-360e-4610-b721-857c71cb71ae'}, 'params': None, 'data': None, 'json': {'id': '1932633426947608576', 'refuseReason': '222'}, 'files': None}
